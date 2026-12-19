@@ -260,6 +260,9 @@ function initScrollReveal() {
     '.mfg-header',
     '.mfg-feature-card',
     '.mfg-card',
+    '.innovation-header-block',
+    '.innovation-collab-card',
+    '.innovation-focus-card',
     '.partners-header',
     '.clients-marquee-wrapper',
     '.feedback-header',
@@ -277,6 +280,7 @@ function initScrollReveal() {
     if (el.parentElement && (el.parentElement.classList.contains('core-services-grid') ||
         el.parentElement.classList.contains('quality-grid') ||
         el.parentElement.classList.contains('why-grid') ||
+        el.parentElement.classList.contains('innovation-focus-grid') ||
         el.parentElement.classList.contains('feedback-cards-grid') ||
         el.parentElement.classList.contains('news-list-col'))) {
       el.parentElement.classList.add('reveal-stagger');
